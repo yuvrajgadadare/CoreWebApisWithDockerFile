@@ -63,5 +63,11 @@ namespace CoreWebApisWithDockerFile.Controllers
         {
             return  "This is Third Test Api";
         }
+ [HttpGet]
+        [Route("api/testfourthapi")]
+        public string  TestFourthApi()
+        {
+            return  "This is Fourth Test Api";
+        }
     }
 }
